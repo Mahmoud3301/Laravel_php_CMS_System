@@ -2,6 +2,8 @@
 
 A simple Content Management System built with **Laravel** and **SQLite**. It allows users to create, view, edit, delete, and manage content in multiple languages.
 
+![CMS Preview](./repo_laravel.png)
+
 ## Features
 
 - Create new content in Arabic.
@@ -74,102 +76,3 @@ This structure allows one original content to have multiple translations without
 
 ```bash
 git clone YOUR_REPOSITORY_URL
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd task_content
-```
-
-### 3. Install Dependencies
-
-```bash
-composer install
-```
-
-### 4. Create Environment File
-
-```bash
-cp .env.example .env
-```
-
-### 5. Generate Application Key
-
-```bash
-php artisan key:generate
-```
-
-### 6. Configure Database
-
-Configure SQLite in your `.env` file:
-
-```env
-DB_CONNECTION=sqlite
-```
-
-Create the database file if it does not exist:
-
-```bash
-touch database/database.sqlite
-```
-
-### 7. Run Migrations
-
-```bash
-php artisan migrate
-```
-
-### 8. Start the Development Server
-
-```bash
-php artisan serve
-```
-
-Open your browser:
-
-```text
-http://127.0.0.1:8000
-```
-
-## Project Structure
-
-```text
-task_content/
-│
-├── app/
-│   ├── Http/
-│   │   └── Controllers/
-│   │       └── ContentController.php
-│   │
-│   └── Models/
-│       ├── Content.php
-│       └── Language.php
-│
-├── database/
-│   └── migrations/
-│
-├── resources/
-│   └── views/
-│       ├── layouts/
-│       │   └── app.blade.php
-│       │
-│       └── contents/
-│           ├── index.blade.php
-│           ├── create.blade.php
-│           ├── edit.blade.php
-│           └── show.blade.php
-│
-└── routes/
-    └── web.php
-```
-
-## Author
-
-**Mahmoud Saeed Mansour**
-
-- GitHub: [Mahmoud3301](https://github.com/Mahmoud3301)
-
----
-
-Built as a Laravel Content Management System project.
